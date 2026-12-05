@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mythos.Cli/Mythos.Cli.csproj" />
+    <Project Path="src/Mythos.Core/Mythos.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mythos.Tests/Mythos.Tests.csproj" />
+  </Folder>
+</Solution>
