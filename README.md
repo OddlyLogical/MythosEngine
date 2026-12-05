@@ -14,6 +14,12 @@ Enter a character name, then try `talk to Mira`, `inspect the chest`, `HP`, `inv
 
 See the [architecture](docs/architecture.md), [roadmap](docs/roadmap.md), and [test results](docs/testing.md). The original [master specification](docs/Mythos_Engine_Master_Spec.md), [simulation addendum](docs/Mythos_Autonomous_Simulation_Addendum.md), and [starting instructions](docs/Codex_Start_Here.md) are preserved.
 
+## Playthrough example
+
+[The Lantern Room](examples/the-lantern-room.pdf) follows a short AI-led playthrough in which the player’s choices shape the story. It contains nine illustrated story pages and two pages of GM notes, including a labeled sluice chamber, a clue sequence, and where to resume.
+
+This PDF is a worked example assembled from a chat playthrough. The offline CLI demo covers the opening room. Built-in graphic novel generation is planned.
+
 ## Release status
 
-This is an offline developer preview. A project license has yet to be selected. The repository contains the source and specifications. Local world databases and generated playthrough art stay with their owner.
+This is an offline developer preview. A project license has yet to be selected. The repository contains source, specifications, and the published playthrough example. Local world databases stay with their owner.
